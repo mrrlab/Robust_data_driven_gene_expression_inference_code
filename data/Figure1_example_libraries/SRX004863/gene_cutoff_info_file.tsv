@@ -1,0 +1,14 @@
+libraryId	SRX004863
+cutoffTPM	3.93339
+proportionGenicPresent	28.3638068448195
+numberGenicPresent	13310
+numberGenic	46926
+proportionCodingPresent	62.2566925193895
+numberPresentCoding	12442
+numberCoding	19985
+proportionIntergenicPresent	0
+numberIntergenicPresent	0
+numberIntergenic	5422
+pValueCutoff	0.05
+meanIntergenic	1.83506259883017
+sdIntergenic	1.59018756592016

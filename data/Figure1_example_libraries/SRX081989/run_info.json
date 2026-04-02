@@ -1,0 +1,14 @@
+{
+	"n_targets": 435330,
+	"n_bootstraps": 0,
+	"n_processed": 46755221,
+	"n_pseudoaligned": 29889226,
+	"n_unique": 7634266,
+	"p_pseudoaligned": 63.9,
+	"p_unique": 16.3,
+	"kallisto_version": "0.51.0",
+	"index_version": 13,
+	"k-mer length": 31,
+	"start_time": "Thu May  8 22:50:13 2025",
+	"call": "kallisto quant -i /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//bgee_v16_0/rna_seq/calls//intergenic_custom/9606/kallisto/transcriptome_Homo_sapiens_GRCh38_transcriptome_wo_intergenic_fa/transcriptome.idx -o /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//bgee_v16_0/rna_seq/calls//all_results/SRX081989 -t 1 --single -l 180 -s 30 /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//FASTQ/RNAseq/9606/SRX081989/SRR306845.fastq.gz /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//FASTQ/RNAseq/9606/SRX081989/SRR306846.fastq.gz"
+}

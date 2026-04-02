@@ -1,0 +1,14 @@
+libraryId	SRX081989
+cutoffTPM	0.691271
+proportionGenicPresent	29.682511528911
+numberGenicPresent	23429
+numberGenic	78932
+proportionCodingPresent	71.8134818055279
+numberPresentCoding	14446
+numberCoding	20116
+proportionIntergenicPresent	0
+numberIntergenicPresent	0
+numberIntergenic	47386
+pValueCutoff	0.05
+meanIntergenic	0.207328543566826
+sdIntergenic	2.54748178118426

@@ -1,0 +1,14 @@
+{
+	"n_targets": 88378,
+	"n_bootstraps": 0,
+	"n_processed": 40669268,
+	"n_pseudoaligned": 31708819,
+	"n_unique": 9619629,
+	"p_pseudoaligned": 78.0,
+	"p_unique": 23.7,
+	"kallisto_version": "0.51.0",
+	"index_version": 13,
+	"k-mer length": 31,
+	"start_time": "Thu May  8 14:41:36 2025",
+	"call": "kallisto quant -i /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//bgee_v16_0/rna_seq/calls//intergenic_custom/9615/kallisto/transcriptome_Canis_lupus_familiaris_ROS_Cfam_1_0_transcriptome_wo_intergenic_fa/transcriptome.idx -o /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//bgee_v16_0/rna_seq/calls//all_results/SRX8483838 -t 1 /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//FASTQ/RNAseq/9615/SRX8483838/SRR11939281_1.fastq.gz /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//FASTQ/RNAseq/9615/SRX8483838/SRR11939281_2.fastq.gz"
+}

@@ -1,0 +1,12 @@
+.git
+.gitignore
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints
+
+# Large data and outputs are mounted at runtime to keep the image small.
+data/
+output_files/
+figures/

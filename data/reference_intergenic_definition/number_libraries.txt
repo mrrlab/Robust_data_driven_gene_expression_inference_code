@@ -1,0 +1,4 @@
+speciesId	speciesName	numberLibrariesUsed	numberLibraries
+7936	Anguilla anguilla	36	36
+8355	Xenopus laevis	57	57
+9974	Manis javanica	11	11

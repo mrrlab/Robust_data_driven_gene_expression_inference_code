@@ -1,0 +1,14 @@
+{
+	"n_targets": 65422,
+	"n_bootstraps": 0,
+	"n_processed": 38246864,
+	"n_pseudoaligned": 27905931,
+	"n_unique": 14500719,
+	"p_pseudoaligned": 73.0,
+	"p_unique": 37.9,
+	"kallisto_version": "0.51.0",
+	"index_version": 13,
+	"k-mer length": 15,
+	"start_time": "Tue May  6 19:32:16 2025",
+	"call": "kallisto quant -i /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//bgee_v16_0/rna_seq/calls//intergenic_custom/6239/kallisto/transcriptome_Caenorhabditis_elegans_WBcel235_transcriptome_wo_intergenic_fa/transcriptome_k15.idx -o /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//bgee_v16_0/rna_seq/calls//all_results/SRX004863 -t 1 --single -l 180 -s 30 /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//FASTQ/RNAseq/6239/SRX004863/SRR016669.fastq.gz /data/FAC/FBM/DEE/mrobinso/bgee_sensitive//FASTQ/RNAseq/6239/SRX004863/SRR016670.fastq.gz"
+}
